@@ -23,10 +23,10 @@
   "devDependencies": {
     "@graphql-codegen/cli": "^5.0",
     "@graphql-codegen/typescript": "^4.0",
-    "@vitejs/plugin-vue": "^4.2",
+    "@vitejs/plugin-vue": "^6.1",
     "@vue/test-utils": "^2.4",
     "jsdom": "^22.1",
-    "vite": "^4.4",
+    "vite": "^8.4",
     "vitest": "^0.34",
     "vue-tsc": "^2.0.21",
     "wasm-pack": "^0.12.1",
