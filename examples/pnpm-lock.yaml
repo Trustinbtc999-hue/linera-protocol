@@ -44,7 +44,7 @@ importers:
         version: 5.9.3
       vitest:
         specifier: ^3.2.4
-        version: 3.2.4(@types/debug@4.1.13)(@vitest/browser@3.2.4)(yaml@2.8.3)
+        version: 3.2.4(@types/debug@4.1.13)(@vitest/browser@3.2.4)(supports-color@7.2.0)(yaml@2.8.3)
 
   ../web/@linera/metamask:
     dependencies:
@@ -53,7 +53,7 @@ importers:
         version: link:../client
       '@metamask/providers':
         specifier: ^22.1.0
-        version: 22.1.1(webextension-polyfill@0.12.0)
+        version: 22.1.1(supports-color@7.2.0)(webextension-polyfill@0.12.0)
       ethers:
         specifier: ^6.14.3
         version: 6.16.0
@@ -89,10 +89,10 @@ importers:
         version: 1.58.0
       eslint:
         specifier: ^9.39.2
-        version: 9.39.4
+        version: 9.39.4(supports-color@7.2.0)
       stylelint:
         specifier: ^16.26.1
-        version: 16.26.1(typescript@5.9.3)
+        version: 16.26.1(supports-color@7.2.0)(typescript@5.9.3)
       typescript:
         specifier: ^5.9.3
         version: 5.9.3
@@ -101,7 +101,7 @@ importers:
         version: 7.1.7(yaml@2.8.3)
       vite-plugin-checker:
         specifier: ^0.8.0
-        version: 0.8.0(eslint@9.39.4)(optionator@0.9.4)(stylelint@16.26.1(typescript@5.9.3))(typescript@5.9.3)(vite@7.1.7(yaml@2.8.3))
+        version: 0.8.0(eslint@9.39.4(supports-color@7.2.0))(optionator@0.9.4)(stylelint@16.26.1(supports-color@7.2.0)(typescript@5.9.3))(typescript@5.9.3)(vite@7.1.7(yaml@2.8.3))
 
   counter/metamask:
     dependencies:
@@ -130,7 +130,7 @@ importers:
         version: 1.58.0
       stylelint:
         specifier: ^16.26.1
-        version: 16.26.1(typescript@5.9.3)
+        version: 16.26.1(supports-color@7.2.0)(typescript@5.9.3)
       typescript:
         specifier: ^5.9.3
         version: 5.9.3
@@ -139,7 +139,7 @@ importers:
         version: 7.1.7(yaml@2.8.3)
       vite-plugin-checker:
         specifier: ^0.8.0
-        version: 0.8.0(eslint@9.39.4)(optionator@0.9.4)(stylelint@16.26.1(typescript@5.9.3))(typescript@5.9.3)(vite@7.1.7(yaml@2.8.3))
+        version: 0.8.0(eslint@9.39.4(supports-color@7.2.0))(optionator@0.9.4)(stylelint@16.26.1(supports-color@7.2.0)(typescript@5.9.3))(typescript@5.9.3)(vite@7.1.7(yaml@2.8.3))
 
   native-fungible/metamask:
     dependencies:
@@ -938,11 +938,6 @@ packages:
     resolution: {integrity: sha512-X7sjQzceUhu1u7Y/ylrRZFU2FS6LRiFVp6rKLPg23y3x3c3DOKAwuXGDp+PAGjh6CSnCjYeAul8pcT8bAl+lSA==}
     engines: {node: ^10 || ^12.20.0 || ^14.13.0 || >=15.0.0}
 
-  cssesc@3.0.0:
-    resolution: {integrity: sha512-/Tb/JcjK111nNScGob5MNtsntNM1aCNUDipB/TkwZFhyDrrE47SOx/18wF2bbjgc3ZzCSKW1T5nt5EbFoAz/Vg==}
-    engines: {node: '>=4'}
-    hasBin: true
-
   debug@4.4.3:
     resolution: {integrity: sha512-RGwwWnwQvkVfavKVt22FGLw+xYSdzARwm0ru6DhTVA3umU5hZc28V3kO4stgYryrTlLpuvgI9GiijltAjNbcqA==}
     engines: {node: '>=6.0'}
@@ -1017,6 +1012,7 @@ packages:
   eslint@9.39.4:
     resolution: {integrity: sha512-XoMjdBOwe/esVgEvLmNsD3IRHkm7fbKIUGvrleloJXUZgDHig2IPWNniv+GwjyJXzuNqVjlr5+4yVUZjycJwfQ==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
+    deprecated: This version is no longer supported. Please see https://eslint.org/version-support for other options.
     hasBin: true
     peerDependencies:
       jiti: '*'
@@ -1468,8 +1464,8 @@ packages:
     peerDependencies:
       postcss: ^8.4.31
 
-  postcss-selector-parser@7.1.1:
-    resolution: {integrity: sha512-orRsuYpJVw8LdAwqqLykBj9ecS5/cRHlI5+nvTo8LcCKmzDmqVORXtOIYEEQuL9D4BxtA1lm5isAqzQZCoQ6Eg==}
+  postcss-selector-parser@7.2.1:
+    resolution: {integrity: sha512-GwxlMgTTXwIom+ebC7an3k6RaJDwklRQQnfiXsLPGicu8FYV/k/+1/9YY2OU2+r938H2t4X0TDxoif+HP2rjzQ==}
     engines: {node: '>=4'}
 
   postcss-value-parser@4.2.0:
@@ -1953,9 +1949,9 @@ snapshots:
       '@csstools/css-parser-algorithms': 3.0.5(@csstools/css-tokenizer@3.0.4)
       '@csstools/css-tokenizer': 3.0.4
 
-  '@csstools/selector-specificity@5.0.0(postcss-selector-parser@7.1.1)':
+  '@csstools/selector-specificity@5.0.0(postcss-selector-parser@7.2.1)':
     dependencies:
-      postcss-selector-parser: 7.1.1
+      postcss-selector-parser: 7.2.1
 
   '@dual-bundle/import-meta-resolve@4.2.1': {}
 
@@ -2037,17 +2033,17 @@ snapshots:
   '@esbuild/win32-x64@0.25.12':
     optional: true
 
-  '@eslint-community/eslint-utils@4.9.1(eslint@9.39.4)':
+  '@eslint-community/eslint-utils@4.9.1(eslint@9.39.4(supports-color@7.2.0))':
     dependencies:
-      eslint: 9.39.4
+      eslint: 9.39.4(supports-color@7.2.0)
       eslint-visitor-keys: 3.4.3
 
   '@eslint-community/regexpp@4.12.2': {}
 
-  '@eslint/config-array@0.21.2':
+  '@eslint/config-array@0.21.2(supports-color@7.2.0)':
     dependencies:
       '@eslint/object-schema': 2.1.7
-      debug: 4.4.3
+      debug: 4.4.3(supports-color@7.2.0)
       minimatch: 3.1.5
     transitivePeerDependencies:
       - supports-color
@@ -2060,10 +2056,10 @@ snapshots:
     dependencies:
       '@types/json-schema': 7.0.15
 
-  '@eslint/eslintrc@3.3.5':
+  '@eslint/eslintrc@3.3.5(supports-color@7.2.0)':
     dependencies:
       ajv: 6.14.0
-      debug: 4.4.3
+      debug: 4.4.3(supports-color@7.2.0)
       espree: 10.4.0
       globals: 14.0.0
       ignore: 5.3.2
@@ -2132,22 +2128,22 @@ snapshots:
 
   '@keyv/serialize@1.1.1': {}
 
-  '@metamask/json-rpc-engine@10.2.3':
+  '@metamask/json-rpc-engine@10.2.3(supports-color@7.2.0)':
     dependencies:
-      '@metamask/rpc-errors': 7.0.3
+      '@metamask/rpc-errors': 7.0.3(supports-color@7.2.0)
       '@metamask/safe-event-emitter': 3.1.2
-      '@metamask/utils': 11.10.0
+      '@metamask/utils': 11.10.0(supports-color@7.2.0)
       '@types/deep-freeze-strict': 1.1.2
       deep-freeze-strict: 1.1.1
       klona: 2.0.6
     transitivePeerDependencies:
       - supports-color
 
-  '@metamask/json-rpc-middleware-stream@8.0.8':
+  '@metamask/json-rpc-middleware-stream@8.0.8(supports-color@7.2.0)':
     dependencies:
-      '@metamask/json-rpc-engine': 10.2.3
+      '@metamask/json-rpc-engine': 10.2.3(supports-color@7.2.0)
       '@metamask/safe-event-emitter': 3.1.2
-      '@metamask/utils': 11.10.0
+      '@metamask/utils': 11.10.0(supports-color@7.2.0)
       readable-stream: 3.6.2
     transitivePeerDependencies:
       - supports-color
@@ -2157,14 +2153,14 @@ snapshots:
       once: 1.4.0
       readable-stream: 3.6.2
 
-  '@metamask/providers@22.1.1(webextension-polyfill@0.12.0)':
+  '@metamask/providers@22.1.1(supports-color@7.2.0)(webextension-polyfill@0.12.0)':
     dependencies:
-      '@metamask/json-rpc-engine': 10.2.3
-      '@metamask/json-rpc-middleware-stream': 8.0.8
+      '@metamask/json-rpc-engine': 10.2.3(supports-color@7.2.0)
+      '@metamask/json-rpc-middleware-stream': 8.0.8(supports-color@7.2.0)
       '@metamask/object-multiplex': 2.1.0
-      '@metamask/rpc-errors': 7.0.3
+      '@metamask/rpc-errors': 7.0.3(supports-color@7.2.0)
       '@metamask/safe-event-emitter': 3.1.2
-      '@metamask/utils': 11.10.0
+      '@metamask/utils': 11.10.0(supports-color@7.2.0)
       detect-browser: 5.3.0
       extension-port-stream: 4.2.0(webextension-polyfill@0.12.0)
       fast-deep-equal: 3.1.3
@@ -2174,9 +2170,9 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@metamask/rpc-errors@7.0.3':
+  '@metamask/rpc-errors@7.0.3(supports-color@7.2.0)':
     dependencies:
-      '@metamask/utils': 11.10.0
+      '@metamask/utils': 11.10.0(supports-color@7.2.0)
       fast-safe-stringify: 2.1.1
     transitivePeerDependencies:
       - supports-color
@@ -2185,7 +2181,7 @@ snapshots:
 
   '@metamask/superstruct@3.2.1': {}
 
-  '@metamask/utils@11.10.0':
+  '@metamask/utils@11.10.0(supports-color@7.2.0)':
     dependencies:
       '@ethereumjs/tx': 4.2.0
       '@metamask/superstruct': 3.2.1
@@ -2193,7 +2189,7 @@ snapshots:
       '@scure/base': 1.2.6
       '@types/debug': 4.1.13
       '@types/lodash': 4.17.24
-      debug: 4.4.3
+      debug: 4.4.3(supports-color@7.2.0)
       lodash: 4.17.23
       pony-cause: 2.1.11
       semver: 7.7.4
@@ -2400,7 +2396,7 @@ snapshots:
       magic-string: 0.30.21
       sirv: 3.0.2
       tinyrainbow: 2.0.0
-      vitest: 3.2.4(@types/debug@4.1.13)(@vitest/browser@3.2.4)(yaml@2.8.3)
+      vitest: 3.2.4(@types/debug@4.1.13)(@vitest/browser@3.2.4)(supports-color@7.2.0)(yaml@2.8.3)
       ws: 8.20.0
     optionalDependencies:
       playwright: 1.58.0
@@ -2603,11 +2599,11 @@ snapshots:
       mdn-data: 2.27.1
       source-map-js: 1.2.1
 
-  cssesc@3.0.0: {}
-
-  debug@4.4.3:
+  debug@4.4.3(supports-color@7.2.0):
     dependencies:
       ms: 2.1.3
+    optionalDependencies:
+      supports-color: 7.2.0
 
   deep-eql@5.0.2: {}
 
@@ -2677,14 +2673,14 @@ snapshots:
 
   eslint-visitor-keys@4.2.1: {}
 
-  eslint@9.39.4:
+  eslint@9.39.4(supports-color@7.2.0):
     dependencies:
-      '@eslint-community/eslint-utils': 4.9.1(eslint@9.39.4)
+      '@eslint-community/eslint-utils': 4.9.1(eslint@9.39.4(supports-color@7.2.0))
       '@eslint-community/regexpp': 4.12.2
-      '@eslint/config-array': 0.21.2
+      '@eslint/config-array': 0.21.2(supports-color@7.2.0)
       '@eslint/config-helpers': 0.4.2
       '@eslint/core': 0.17.0
-      '@eslint/eslintrc': 3.3.5
+      '@eslint/eslintrc': 3.3.5(supports-color@7.2.0)
       '@eslint/js': 9.39.4
       '@eslint/plugin-kit': 0.4.1
       '@humanfs/node': 0.16.7
@@ -2694,7 +2690,7 @@ snapshots:
       ajv: 6.14.0
       chalk: 4.1.2
       cross-spawn: 7.0.6
-      debug: 4.4.3
+      debug: 4.4.3(supports-color@7.2.0)
       escape-string-regexp: 4.0.0
       eslint-scope: 8.4.0
       eslint-visitor-keys: 4.2.1
@@ -3108,9 +3104,8 @@ snapshots:
     dependencies:
       postcss: 8.5.8
 
-  postcss-selector-parser@7.1.1:
+  postcss-selector-parser@7.2.1:
     dependencies:
-      cssesc: 3.0.0
       util-deprecate: 1.0.2
 
   postcss-value-parser@4.2.0: {}
@@ -3254,20 +3249,20 @@ snapshots:
     dependencies:
       js-tokens: 9.0.1
 
-  stylelint@16.26.1(typescript@5.9.3):
+  stylelint@16.26.1(supports-color@7.2.0)(typescript@5.9.3):
     dependencies:
       '@csstools/css-parser-algorithms': 3.0.5(@csstools/css-tokenizer@3.0.4)
       '@csstools/css-syntax-patches-for-csstree': 1.1.1(css-tree@3.2.1)
       '@csstools/css-tokenizer': 3.0.4
       '@csstools/media-query-list-parser': 4.0.3(@csstools/css-parser-algorithms@3.0.5(@csstools/css-tokenizer@3.0.4))(@csstools/css-tokenizer@3.0.4)
-      '@csstools/selector-specificity': 5.0.0(postcss-selector-parser@7.1.1)
+      '@csstools/selector-specificity': 5.0.0(postcss-selector-parser@7.2.1)
       '@dual-bundle/import-meta-resolve': 4.2.1
       balanced-match: 2.0.0
       colord: 2.9.3
       cosmiconfig: 9.0.1(typescript@5.9.3)
       css-functions-list: 3.3.3
       css-tree: 3.2.1
-      debug: 4.4.3
+      debug: 4.4.3(supports-color@7.2.0)
       fast-glob: 3.3.3
       fastest-levenshtein: 1.0.16
       file-entry-cache: 11.1.2
@@ -3287,7 +3282,7 @@ snapshots:
       postcss: 8.5.8
       postcss-resolve-nested-selector: 0.1.6
       postcss-safe-parser: 7.0.1(postcss@8.5.8)
-      postcss-selector-parser: 7.1.1
+      postcss-selector-parser: 7.2.1
       postcss-value-parser: 4.2.0
       resolve-from: 5.0.0
       string-width: 4.2.3
@@ -3388,10 +3383,10 @@ snapshots:
 
   uuid@9.0.1: {}
 
-  vite-node@3.2.4(yaml@2.8.3):
+  vite-node@3.2.4(supports-color@7.2.0)(yaml@2.8.3):
     dependencies:
       cac: 6.7.14
-      debug: 4.4.3
+      debug: 4.4.3(supports-color@7.2.0)
       es-module-lexer: 1.7.0
       pathe: 2.0.3
       vite: 7.1.7(yaml@2.8.3)
@@ -3409,7 +3404,7 @@ snapshots:
       - tsx
       - yaml
 
-  vite-plugin-checker@0.8.0(eslint@9.39.4)(optionator@0.9.4)(stylelint@16.26.1(typescript@5.9.3))(typescript@5.9.3)(vite@7.1.7(yaml@2.8.3)):
+  vite-plugin-checker@0.8.0(eslint@9.39.4(supports-color@7.2.0))(optionator@0.9.4)(stylelint@16.26.1(supports-color@7.2.0)(typescript@5.9.3))(typescript@5.9.3)(vite@7.1.7(yaml@2.8.3)):
     dependencies:
       '@babel/code-frame': 7.29.0
       ansi-escapes: 4.3.2
@@ -3427,9 +3422,9 @@ snapshots:
       vscode-languageserver-textdocument: 1.0.12
       vscode-uri: 3.1.0
     optionalDependencies:
-      eslint: 9.39.4
+      eslint: 9.39.4(supports-color@7.2.0)
       optionator: 0.9.4
-      stylelint: 16.26.1(typescript@5.9.3)
+      stylelint: 16.26.1(supports-color@7.2.0)(typescript@5.9.3)
       typescript: 5.9.3
 
   vite@7.1.7(yaml@2.8.3):
@@ -3444,7 +3439,7 @@ snapshots:
       fsevents: 2.3.3
       yaml: 2.8.3
 
-  vitest@3.2.4(@types/debug@4.1.13)(@vitest/browser@3.2.4)(yaml@2.8.3):
+  vitest@3.2.4(@types/debug@4.1.13)(@vitest/browser@3.2.4)(supports-color@7.2.0)(yaml@2.8.3):
     dependencies:
       '@types/chai': 5.2.3
       '@vitest/expect': 3.2.4
@@ -3455,7 +3450,7 @@ snapshots:
       '@vitest/spy': 3.2.4
       '@vitest/utils': 3.2.4
       chai: 5.3.3
-      debug: 4.4.3
+      debug: 4.4.3(supports-color@7.2.0)
       expect-type: 1.3.0
       magic-string: 0.30.21
       pathe: 2.0.3
@@ -3467,7 +3462,7 @@ snapshots:
       tinypool: 1.1.1
       tinyrainbow: 2.0.0
       vite: 7.1.7(yaml@2.8.3)
-      vite-node: 3.2.4(yaml@2.8.3)
+      vite-node: 3.2.4(supports-color@7.2.0)(yaml@2.8.3)
       why-is-node-running: 2.3.0
     optionalDependencies:
       '@types/debug': 4.1.13
