@@ -29,7 +29,7 @@
     "vite": "^4.4",
     "vitest": "^0.34",
     "vue-tsc": "^2.0.21",
-    "wasm-pack": "^0.12.1",
+    "wasm-pack": "^0.15.2",
     "webdriverio": "^8.16.4"
   }
 }
