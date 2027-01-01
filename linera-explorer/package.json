@@ -30,6 +30,6 @@
     "vitest": "^0.34",
     "vue-tsc": "^2.0.21",
     "wasm-pack": "^0.12.1",
-    "webdriverio": "^8.16.4"
+    "webdriverio": "^10.3.0"
   }
 }
